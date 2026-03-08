@@ -1,0 +1,30 @@
+﻿{
+    "name":  "clips",
+    "version":  "1.0.0",
+    "description":  "MG Delivery web + backend + android app",
+    "main":  "server.js",
+    "scripts":  {
+                    "start":  "node server.js",
+                    "dev":  "node server.js",
+                    "mobile:prepare":  "powershell -ExecutionPolicy Bypass -File .\\\\prepare-mobile.ps1",
+                    "mobile:copy":  "node .\\\\node_modules\\\\@capacitor\\\\cli\\\\bin\\\\capacitor copy android",
+                    "mobile:sync":  "node .\\\\node_modules\\\\@capacitor\\\\cli\\\\bin\\\\capacitor sync android",
+                    "mobile:open":  "node .\\\\node_modules\\\\@capacitor\\\\cli\\\\bin\\\\capacitor open android"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "dependencies":  {
+                         "@capacitor/android":  "^8.2.0",
+                         "@capacitor/cli":  "^8.2.0",
+                         "@capacitor/core":  "^8.2.0",
+                         "bcryptjs":  "^3.0.3",
+                         "dotenv":  "^17.3.1",
+                         "express":  "^5.2.1",
+                         "jsonwebtoken":  "^9.0.3",
+                         "nodemailer":  "^8.0.1",
+                         "pg":  "^8.20.0"
+                     }
+}

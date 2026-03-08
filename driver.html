@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بوابة السواقين | MG Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Teko:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="driver">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img src="15.jpg" alt="MG Delivery" class="brand-logo" />
+      <div>
+        <h1>MG Delivery</h1>
+        <p>بوابة السواقين (محمية)</p>
+      </div>
+    </a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="order.html">اعمل طلب</a>
+      <a href="track.html">متابعة طلبي</a>
+    </nav>
+  </header>
+
+  <main class="panel-wrap">
+    <section id="driver-auth" class="panel"></section>
+
+    <section id="driver-app" class="panel hidden">
+      <div class="panel-head">
+        <h2 id="driver-title">طلبات السواق</h2>
+        <button id="driver-logout" class="btn ghost">تسجيل الخروج</button>
+      </div>
+      <div id="driver-orders" class="cards"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

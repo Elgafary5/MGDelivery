@@ -1,0 +1,77 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اعمل طلب | MG Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Teko:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="order">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img src="15.jpg" alt="MG Delivery" class="brand-logo" />
+      <div>
+        <h1>MG Delivery</h1>
+        <p>إنشاء طلب جديد</p>
+      </div>
+    </a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="order.html" class="active">اعمل طلب</a>
+      <a href="track.html">متابعة طلبي</a>
+    </nav>
+  </header>
+
+  <main class="panel-wrap">
+    <section id="customer-auth-order" class="panel"></section>
+
+    <section id="order-panel" class="panel hidden">
+      <div class="panel-head">
+        <h2>بيانات الطلب</h2>
+        <button id="customer-logout-order" class="btn ghost">تسجيل خروج العميل</button>
+      </div>
+      <p class="note">الدفع كاش عند الاستلام. السعر يتحدد لاحقًا من الإدارة ثم يصلك للموافقة.</p>
+      <form id="order-form" class="grid-form">
+        <label>
+          اسم العميل
+          <input type="text" name="customerName" required />
+        </label>
+
+        <label>
+          رقم الموبايل
+          <input type="tel" name="phone" required />
+        </label>
+
+        <label>
+          مكان الاستلام / المحل
+          <input type="text" name="pickup" required placeholder="مثال: مطعم كذا - شارع كذا" />
+        </label>
+
+        <label>
+          العنوان النهائي للتوصيل
+          <input type="text" name="dropoff" required placeholder="مثال: حي السلام - عمارة 12" />
+        </label>
+
+        <label class="full">
+          تفاصيل الطلب
+          <textarea name="items" rows="4" required placeholder="اكتب كل المطلوب بالتفصيل"></textarea>
+        </label>
+
+        <label class="full">
+          ملاحظات إضافية
+          <textarea name="notes" rows="3" placeholder="أي ملاحظات للسواق"></textarea>
+        </label>
+
+        <button type="submit" class="btn primary">تأكيد الطلب</button>
+      </form>
+      <p id="order-feedback" class="feedback"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
